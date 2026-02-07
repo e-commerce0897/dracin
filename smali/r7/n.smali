@@ -1,0 +1,14 @@
+.class public abstract Lr7/n;
+.super Ljava/lang/Object;
+.source "r8-map-id-dd8249101b16d8913e56db9863d07518dbab1dc01250943903dc4fdc3eaa2395"
+
+# interfaces
+.implements Ljava/io/Closeable;
+
+
+# virtual methods
+.method public abstract b()Lm4/j;
+.end method
+
+.method public abstract d()Lsa/h;
+.end method
